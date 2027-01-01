@@ -1,26 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-instrument-sans), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@theme {
+  --color-ink: #141312;
+  --color-quiet: #5f5b56;
+  --color-quiet-strong: #3c3935;
+  --color-quiet-light: #d5d1cb;
+  --color-rule: #dedbd6;
+  --color-card-rule: #e6e3de;
+  --color-page: #f2f1ef;
+  --color-track: #edebe7;
+  --color-butter: #f8e08e;
+  --color-orchid: #f4c6f0;
+  --color-mint: #c8ede0;
+  --color-leaf: #c8edc0;
+  --color-blush: #f7dde3;
+  --color-heart: #e5484d;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Second line of the big headlines fades from ink to warm gray */
+.text-fade {
+  background-image: linear-gradient(in oklab 90deg, #141312 20%, #8e8880 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
