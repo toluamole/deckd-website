@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { Footer } from "./_components/footer";
+import { Header } from "./_components/header";
 import { WaitlistForm } from "./_components/waitlist-form";
 
 /*
@@ -65,30 +67,6 @@ function Photo({
     <div className={`relative shrink-0 overflow-hidden ${className}`}>
       <Image src={src} alt={alt} fill sizes={sizes} priority={priority} className="object-cover" />
     </div>
-  );
-}
-
-function Header() {
-  return (
-    <header className="flex h-20 items-center px-5 lg:h-[104px] lg:px-16">
-      <span className="flex-1 text-[23px] leading-7 font-bold tracking-[-0.025em] lg:text-[26px] lg:leading-8">
-        Deckd
-      </span>
-      <nav className="hidden gap-9 text-base leading-[22px] font-medium lg:flex">
-        <a href="#styling">Styling</a>
-        <a href="#how-it-works">How it works</a>
-        <a href="#waitlist">Privacy</a>
-      </nav>
-      <div className="flex justify-end lg:flex-1">
-        <a
-          href="#waitlist"
-          className="flex h-12 shrink-0 items-center justify-center rounded-[28px] bg-ink px-6 text-base leading-[22px] font-semibold text-white"
-        >
-          <span className="lg:hidden">Join</span>
-          <span className="hidden lg:inline">Join the waitlist</span>
-        </a>
-      </div>
-    </header>
   );
 }
 
@@ -463,20 +441,6 @@ function FinalCta() {
         ))}
       </div>
     </section>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className="flex items-center gap-6 border-t border-rule px-5 py-6 lg:px-16 lg:py-7">
-      <span className="flex-1 text-lg leading-6 font-bold">Deckd</span>
-      <a href="#waitlist" className="text-[15px] leading-5 text-quiet">
-        Privacy
-      </a>
-      <a href="#contact" className="text-[15px] leading-5 text-quiet">
-        Contact
-      </a>
-    </footer>
   );
 }
 
