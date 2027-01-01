@@ -50,7 +50,7 @@ const KEPT: [what: string, howLong: string][] = [
   ["Our servers’ logs", "7 days"],
   ["Backups of our database, which has no photos in it", "Up to 30 days"],
   ["What OpenAI keeps to check for misuse", "Up to 30 days"],
-  ["Your email on the waitlist", "Until you ask us to take it off"],
+  ["Your email on the waitlist", "Until you leave with the link in our email, or ask us"],
 ];
 
 const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
@@ -140,8 +140,9 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
     body: (
       <>
         <p>
-          Deckd’s pictures and suggestions are made by OpenAI, a company in the United States. We send it only what each
-          job needs:
+          Deckd’s pictures and suggestions are made by OpenAI, a company in the United States. We ask you before anything
+          of yours goes there the first time, and again before we send a photo of you. Then we send only what each job
+          needs:
         </p>
         <List>
           <li>
@@ -159,6 +160,11 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
             <b>When you ask for ideas:</b> the mood you described, its photos, and a list of what is in your closet.
           </li>
         </List>
+        <p>
+          You can turn AI off at any time: in the app, go to Me, then Photos and privacy. From then on we send nothing of
+          yours to OpenAI. Friends can’t try looks on you, nobody can try on clothes you lent or posted, and you add new
+          pieces by hand.
+        </p>
         <p>
           We don’t send your name or email with it, only a scrambled code. OpenAI says it doesn’t use this to train its
           models, and keeps it for up to 30 days to check for misuse. If its checks find something that may be against the
