@@ -8,6 +8,9 @@ export function Footer() {
       <Link href="/privacy" className="text-[15px] leading-5 text-quiet">
         Privacy
       </Link>
+      <Link href="/terms" className="text-[15px] leading-5 text-quiet">
+        Terms
+      </Link>
       <a href={`mailto:${CONTACT_EMAIL}`} className="text-[15px] leading-5 text-quiet">
         Contact
       </a>

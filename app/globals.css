@@ -33,4 +33,7 @@ body {
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
+  /* The lines are so tight that the background, and the letters with it, would end above the tails of g, p and y. */
+  padding-bottom: 0.15em;
+  margin-bottom: -0.15em;
 }
