@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "deckd-website",
+  "compatibility_date": "2026-12-30",
+  "main": "worker.ts",
+  "assets": { "directory": "out" },
+  // In front of the deckd-web Worker, which has this address as its own domain.
+  "routes": [{ "pattern": "deckd.novacaneapp.com/*", "zone_name": "novacaneapp.com" }],
+  "workers_dev": false,
+  "preview_urls": false
+}
