@@ -44,6 +44,7 @@ const KEPT: [what: string, howLong: string][] = [
   ["Photos of an outfit you have changed since", "30 days"],
   ["The list of notifications in the app", "90 days"],
   ["Records of pictures the AI made, without the pictures", "30 days"],
+  ["How many AI pictures you made this month, under a scrambled code", "Until the month is over, even if you delete your account"],
   ["Sign-in codes", "5 minutes"],
   ["Being signed in on a phone", "30 days after you last used it"],
   ["Our servers’ logs", "7 days"],
@@ -97,7 +98,10 @@ const SECTIONS: { id: string; title: string; body: ReactNode }[] = [
         <h3>What comes with using Deckd</h3>
         <List>
           <li>Your time zone, and an address for your phone’s notifications if you turn them on.</li>
-          <li>How many AI pictures you made today, so we can keep to the daily limit.</li>
+          <li>
+            How many AI pictures you made today and this month, so we can keep to the limits. We count them under a
+            scrambled code made from your email.
+          </li>
           <li>
             Your internet address. It is used for a moment to stop anyone from trying too often, and we only save it
             scrambled.
