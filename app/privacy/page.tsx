@@ -217,7 +217,9 @@ const SECTIONS: Section[] = [
           </li>
           <li>
             <b>Everyone on Deckd</b> can see what you post in Discover, and your page if you have one. A post is a copy.
-            The closet or look it came from stays private.
+            The closet or look it came from stays private. A look you post also shows how you wear each piece, such as
+            tucked in or open, and someone who tries it on wears it the same way. The photo on your model only shows if
+            you turn that on for the post. What a friend lent you is left out, except in that photo.
           </li>
           <li>
             <b>The Deckd team</b> checks posts with something for sale, and posts, people or shared looks someone reports.
