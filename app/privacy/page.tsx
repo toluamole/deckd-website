@@ -12,7 +12,7 @@ export const metadata: Metadata = {
  * Everything here describes what the app and the API really do. When one of them starts to keep,
  * send or share something else, change this page and its date first.
  */
-const UPDATED = "1 January 2027";
+const UPDATED = "2 January 2027";
 
 const SHORT = [
   {
@@ -192,7 +192,9 @@ const SECTIONS: Section[] = [
             trust.
           </li>
           <li>
-            <b>Friends in Deckd</b> see your name and profile photo, and nothing else until you ask them.
+            <b>Friends in Deckd</b> see your name and profile photo, and nothing else until you ask them. If you send
+            someone your link to add you, anyone who has it can see your first name and add you, until it ends after 7
+            days or you turn it off.
           </li>
           <li>
             <b>Your measurements</b> only go to the one person you ask, and only if you turn that on. Your sizes go to
