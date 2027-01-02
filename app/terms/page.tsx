@@ -99,9 +99,8 @@ const SECTIONS: Section[] = [
           that.
         </p>
         <p>
-          The Deckd team looks at every report. We can take down a post or a shared look, stop someone’s page, or close their
-          account.
-          If you think we got it wrong, write to <Mail />.
+          The Deckd team looks at every report. We can take down a post or a shared look, stop someone’s page, stop them from
+          sharing looks, or close their account. If you think we got it wrong, write to <Mail />.
         </p>
       </>
     ),
