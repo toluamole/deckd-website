@@ -94,7 +94,7 @@ const SECTIONS: Section[] = [
             <b>Answers to a look someone shared:</b> what you tapped, under a random code. It doesn’t say who you are.
           </li>
           <li>
-            <b>The waitlist:</b> your email, if you join it here.
+            <b>The waitlist:</b> your email, if you join it here, and when we invited you to the beta.
           </li>
         </List>
         <p>Deckd only gets the photos you take or choose in it. It can’t look through the rest of your photos.</p>
@@ -246,6 +246,10 @@ const SECTIONS: Section[] = [
           <li>
             <b>Expo, Apple and Google</b> bring notifications to your phone. Those can have a friend’s name in them, but
             never notes or details.
+          </li>
+          <li>
+            <b>Apple</b> also gets your email from the waitlist when we invite you to the beta, so it can send you the
+            invitation to TestFlight. Write to us if you want to be taken out of it.
           </li>
         </List>
         <p>
