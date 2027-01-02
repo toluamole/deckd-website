@@ -92,6 +92,7 @@ const SECTIONS: Section[] = [
           </li>
           <li>
             <b>Answers to a look someone shared:</b> what you tapped, under a random code. It doesn’t say who you are.
+            If you report the look, we keep what you say is wrong with it, and not who said it.
           </li>
           <li>
             <b>The waitlist:</b> your email, if you join it here, and when we invited you to the beta.
@@ -219,8 +220,8 @@ const SECTIONS: Section[] = [
             The closet or look it came from stays private.
           </li>
           <li>
-            <b>The Deckd team</b> checks posts with something for sale, and posts or people someone reports. The few who
-            run Deckd can also see names, emails and how much the AI was used.
+            <b>The Deckd team</b> checks posts with something for sale, and posts, people or shared looks someone reports.
+            The few who run Deckd can also see names, emails and how much the AI was used.
           </li>
         </List>
         <p>

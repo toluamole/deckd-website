@@ -7,7 +7,7 @@ const INTRO = "What you can expect from Deckd, and what we expect from you.";
 export const metadata: Metadata = { title: "Terms of use for Deckd", description: INTRO };
 
 /* Everything here describes what the app and the API really do. When that changes, change this page and its date first. */
-const UPDATED = "1 January 2027";
+const UPDATED = "2 January 2027";
 
 const SECTIONS: Section[] = [
   {
@@ -95,7 +95,12 @@ const SECTIONS: Section[] = [
           them.
         </p>
         <p>
-          The Deckd team looks at every report. We can take a post down, stop someone’s page, or close their account.
+          A look someone shared with a link has “Report this look” at the bottom of its page. You don’t need an account for
+          that.
+        </p>
+        <p>
+          The Deckd team looks at every report. We can take down a post or a shared look, stop someone’s page, or close their
+          account.
           If you think we got it wrong, write to <Mail />.
         </p>
       </>
