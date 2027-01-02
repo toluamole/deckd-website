@@ -41,6 +41,7 @@ const KEPT: [what: string, howLong: string][] = [
   ["Your account, closet, looks and boards", "Until you delete them, or your account"],
   ["Photos of you, your model and your measurements", "Until you delete them, or your account"],
   ["Photos of an outfit you have changed since", "30 days"],
+  ["Looks you share with a link, and the answers", "7 days, then deleted that night. At once if you stop sharing"],
   ["The list of notifications in the app", "90 days"],
   ["Records of pictures the AI made, without the pictures", "30 days"],
   ["How many AI pictures you made this month, under a scrambled code", "Until the month is over, even if you delete your account"],
@@ -88,6 +89,9 @@ const SECTIONS: Section[] = [
           <li>
             <b>What you and your friends send each other:</b> looks, notes and requests, and the names you give your
             friends. Someone who styles you without an account gives us only the looks and notes they send.
+          </li>
+          <li>
+            <b>Answers to a look someone shared:</b> what you tapped, under a random code. It doesn’t say who you are.
           </li>
           <li>
             <b>The waitlist:</b> your email, if you join it here.
@@ -195,6 +199,13 @@ const SECTIONS: Section[] = [
             <b>Friends in Deckd</b> see your name and profile photo, and nothing else until you ask them. If you send
             someone your link to add you, anyone who has it can see your first name and add you, until it ends after 7
             days or you turn it off.
+          </li>
+          <li>
+            <b>Anyone with the link to a look you share</b> sees your first name and the picture you made, which can show
+            you. For a single look they also see its name, and your own pieces in it. They never see your sizes, your
+            measurements, prices or the rest of your closet. You see how many people answered, not who. The link stops
+            after 7 days, or as soon as you stop sharing. People and chat apps can keep a copy of the picture, and we
+            can’t delete that.
           </li>
           <li>
             <b>Your measurements</b> only go to the one person you ask, and only if you turn that on. Your sizes go to
@@ -323,8 +334,8 @@ const SECTIONS: Section[] = [
     body: (
       <p>
         Everything travels encrypted. There is no password to steal, because you sign in with a code that works once. Codes
-        and sharing links are only saved scrambled, so a copy of our database couldn’t be used to open them. No system is
-        perfectly safe. If something ever goes wrong with your information, we’ll tell you.
+        and the links to add or style you are only saved scrambled, so a copy of our database couldn’t be used to open
+        them. The link to a look you share is saved as it is, so you can send it again. No system is perfectly safe. If something ever goes wrong with your information, we’ll tell you.
       </p>
     ),
   },
@@ -333,7 +344,8 @@ const SECTIONS: Section[] = [
     title: "On the web",
     body: (
       <p>
-        This website doesn’t set cookies or count visitors. The page a friend’s link opens keeps a key in the browser, so
+        This website doesn’t count visitors. It sets one cookie, and only when you answer a look someone shared: a random
+        code that remembers your answer, so you can change it. It only works for that link, for 7 days. The page a friend’s link opens keeps a key in the browser, so
         they can find the looks they started. It works for one day.
       </p>
     ),
